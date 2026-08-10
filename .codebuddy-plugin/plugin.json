@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "A PPT drawing expert that uses the Image2PPT skill to generate and refine full PPT decks or single slides from user materials and style preferences.",
   "author": {
-    "name": "WorkBuddy User",
-    "email": ""
+    "name": "zhaozhengtong",
+    "email": "zhaozhengtong1@gmail.com"
   },
   "agents": ["./agents/ppt-expert.md"],
   "skills": ["./skills/image2-ppt"],
