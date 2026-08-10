@@ -1,0 +1,6 @@
+# image2-ppt 单路径融合 SOP 依赖
+requests>=2.31
+python-dotenv>=1.0
+python-pptx>=1.0
+Pillow>=10.0
+pymupdf>=1.24        # render_template.py 的 PDF→PNG 兜底（本机 PowerPoint COM 优先）

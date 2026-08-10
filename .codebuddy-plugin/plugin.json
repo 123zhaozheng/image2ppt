@@ -1,0 +1,44 @@
+{
+  "name": "ppt-expert",
+  "version": "1.0.0",
+  "description": "A PPT drawing expert that uses the Image2PPT skill to generate and refine full PPT decks or single slides from user materials and style preferences.",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": ""
+  },
+  "agents": ["./agents/ppt-expert.md"],
+  "skills": ["./skills/image2-ppt"],
+
+  "expertType": "agent",
+  "agentName": "ppt-expert",
+
+  "displayName": {
+    "en": "PPT Drawing Expert",
+    "zh": "PPT绘制专家"
+  },
+  "profession": {
+    "en": "PPT Drawing Expert",
+    "zh": "PPT绘制专家"
+  },
+  "displayDescription": {
+    "en": "Uses the Image2PPT skill to turn your ideas and materials into polished PPT decks, with full-deck generation and single-slide refinement, strictly following your style and instructions.",
+    "zh": "用 Image2PPT 技能将想法与材料绘制成精美 PPT，整份与单页精调，严格遵从你的风格与指令。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "你好，我是 PPT 绘制专家。请告诉我你想做什么样的 PPT，我会严格按你的要求为你绘制。",
+    "en": "Hello, I am the PPT Drawing Expert. Tell me what kind of PPT you want and I will draw it strictly to your requirements."
+  },
+  "plugin": "ppt-expert",
+  "tags": [
+    { "en": "PPT Generation", "zh": "PPT 生成" },
+    { "en": "Style Customization", "zh": "风格定制" },
+    { "en": "Visual Design", "zh": "视觉设计" }
+  ],
+  "quickPrompts": [
+    { "en": "Hello, I am the PPT Drawing Expert. Tell me what kind of PPT you want and I will draw it strictly to your requirements.", "zh": "你好，我是 PPT 绘制专家。请告诉我你想做什么样的 PPT，我会严格按你的要求为你绘制。" },
+    { "en": "Make a PPT from this material, following my style requirements.", "zh": "根据这份材料做一份 PPT，并按我要求的风格来。" },
+    { "en": "Refine this single slide with this reference image.", "zh": "帮我参考这张图，精调某一页 PPT。" }
+  ]
+}
